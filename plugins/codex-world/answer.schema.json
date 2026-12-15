@@ -1,0 +1,38 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "reply": {
+      "type": "string"
+    },
+    "mood": {
+      "type": "string",
+      "enum": [
+        "松弛",
+        "雀跃",
+        "好奇",
+        "专注",
+        "想念",
+        "安静",
+        "犯困",
+        "低落"
+      ]
+    },
+    "suggestion": {
+      "type": "string"
+    },
+    "growth": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "reply",
+    "mood",
+    "suggestion",
+    "growth",
+    "title"
+  ]
+}

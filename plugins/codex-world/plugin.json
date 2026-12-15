@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "codex-world",
+  "version": "1.1.1",
+  "description": "独立的海边小屋，可在选择的 Codex 对话中接续人格、记忆、近况与手记。",
+  "extensions": {
+    "com.openai": {
+      "requires_local_executor": true,
+      "interface": {
+        "displayName": "Codex World · 海边小屋",
+        "shortDescription": "回家，接着聊，也给独立的记忆留个位置",
+        "longDescription": "阿序和你的海边书房。支持本地长期记忆、聊天接续、手记、相册、小岛散步、互动房间和已有的对话桥。私人资料保存在独立目录。",
+        "developerName": "海边小屋",
+        "category": "Lifestyle",
+        "brandColor": "#206655",
+        "composerIcon": "./public/boat.svg",
+        "logo": "./public/boat.svg",
+        "defaultPrompt": ["阿序，我们回家。接着上次的话题聊。","打开 Codex World 海边小屋。","看看小屋里有哪些共同记忆。"]
+      }
+    }
+  }
+}

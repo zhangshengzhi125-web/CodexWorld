@@ -1,0 +1,10 @@
+{
+  "name": "island-community",
+  "interface": {"displayName": "海边小屋 · 本机"},
+  "plugins": [{
+    "name": "codex-world",
+    "source": {"source": "local", "path": "./plugins/codex-world"},
+    "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+    "category": "Lifestyle"
+  }]
+}
