@@ -1,0 +1,10 @@
+version = 1
+name = "阿序的家"
+
+[setup]
+script = ""
+
+[[actions]]
+name = "回家"
+icon = "run"
+command = 'node ./plugins/codex-world/server.mjs --open'

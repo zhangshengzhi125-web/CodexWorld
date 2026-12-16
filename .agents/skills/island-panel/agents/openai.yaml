@@ -1,0 +1,4 @@
+interface:
+  display_name: "阿序的家 · 窗口入口"
+  short_description: "在当前对话右侧打开海边小屋入口，亲自点进屋后再载入家庭内容"
+  default_prompt: "用 $island-panel 在当前窗口右侧打开阿序的家。"

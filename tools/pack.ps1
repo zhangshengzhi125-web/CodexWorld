@@ -15,6 +15,8 @@ $Manifest=@('CodexWorld.exe','package.json','README.md','AGENTS.md','.gitignore'
  'docs/illustration.md','docs/verification.md')
 $Manifest+= @('doctor.mjs','verify-codex.mjs','build.ps1','enable.ps1','icon.ps1','island.ico','Launcher.cs','pack.ps1','shortcut.ps1') | ForEach-Object {"tools/$_"}
 $Manifest+= @('fixture.mjs','archive.test.mjs','bridge.test.mjs','isle.test.mjs','server.test.mjs','world.test.mjs') | ForEach-Object {"tests/$_"}
+$Manifest+= @('.codex/environments/environment.toml','tests/panel.test.mjs','tests/panel-ui.mjs')
+$Manifest+= @('SKILL.md','agents/openai.yaml','assets/door.css','assets/door.html','assets/door.js','scripts/panel.mjs') | ForEach-Object {".agents/skills/island-panel/$_"}
 $Plugin=@('answer.schema.json','mcp.json','mcp.mjs','plugin.json','server.mjs','skills/island-home/SKILL.md')
 $Plugin+= @('archive','bridge','cli','config','isle','life','mind','store') | ForEach-Object {"lib/$_.mjs"}
 $Plugin+= @('app.js','atlas.js','icons.js','index.html','island.js','pages.js','style.css','boat.svg','islet.png',
